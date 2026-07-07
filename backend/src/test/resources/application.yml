@@ -1,0 +1,20 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:petcare;DB_CLOSE_DELAY=-1;MODE=PostgreSQL
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+
+app:
+  jwt:
+    secret: c2VjcmV0LWtleS1mb3ItcGV0Y2FyZS1zeXN0ZW0tY2hhbmdlLW1lLXBsZWFzZS0xMjM0NTY3ODkw
+    expiration-ms: 86400000
+
+cors:
+  allowed-origins: http://localhost:4200
